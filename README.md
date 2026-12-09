@@ -26,16 +26,17 @@ Commit message:
 ## Iteration 2
 
 What changed:
--
+-The method now finds the largest number in the array instead of adding them up. The AI named the method findLargest, so I renamed it to findResult to match the tests.
 
 What improved:
--
+-4 of 5 tests now pass, including arrays with all negative numbers and the largest value at the start.
 
 What still failed and why:
--
+-emptyArray failed with an ArrayIndexOutOfBoundsException. The code reads values[0] without checking whether the array is empty, so it crashes when there are no elements.
+
 
 Commit message:
--
+-Iteration 2: largest value implementation
 
 ---
 
